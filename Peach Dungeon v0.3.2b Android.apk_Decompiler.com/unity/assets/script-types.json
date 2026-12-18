@@ -1,0 +1,212 @@
+[
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "TemplateAsset",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 11993
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "VisualTreeAsset",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 11995
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "StyleSheet",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 11998
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine",
+    "class": "GUISkin",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 12001
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.Tilemaps",
+    "class": "Tile",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 13312
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.Tilemaps",
+    "class": "TileBase",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 13313
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.TextCore.Text",
+    "class": "TextSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19000
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.TextCore.Text",
+    "class": "FontAsset",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19001
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.TextCore.Text",
+    "class": "SpriteAsset",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19002
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.TextCore.Text",
+    "class": "TextColorGradient",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19003
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.TextCore.Text",
+    "class": "TextStyleSheet",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19004
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "VectorImage",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19100
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "PanelSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19101
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "UIDocument",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19102
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "PanelTextSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19103
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "UIRenderer",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19104
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements.InputSystem",
+    "class": "InputSystemEventSystem",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19105
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "PanelInputConfiguration",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19106
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "FilterFunctionDefinition",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19107
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.UIElements",
+    "class": "ThemeStyleSheet",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19202
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.LowLevelPhysics2D",
+    "class": "PhysicsLowLevelSettings2D",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 19300
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceGeneralSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21000
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceManagerSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21001
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceLoader",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21002
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceLoaderHelper",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21003
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceManagerSpawner",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21004
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "AdaptivePerformanceScaler",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21005
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance",
+    "class": "IAdaptivePerformanceSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21006
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance.Basic",
+    "class": "BasicProviderLoader",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21007
+  },
+  {
+    "assembly": "UnityEngine",
+    "namespace": "UnityEngine.AdaptivePerformance.Basic",
+    "class": "BasicProviderSettings",
+    "serialized_file": "0001_0001_unity default resources.assets",
+    "path_id": 21008
+  }
+]

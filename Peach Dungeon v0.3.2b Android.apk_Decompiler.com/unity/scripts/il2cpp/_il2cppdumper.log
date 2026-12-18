@@ -1,0 +1,5 @@
+Initializing metadata...
+System.NotSupportedException: ERROR: Metadata file supplied is not a supported version[39].
+   at Il2CppDumper.Metadata..ctor(Stream stream)
+   at Il2CppDumper.Program.Init(String il2cppPath, String metadataPath, Metadata& metadata, Il2Cpp& il2Cpp)
+   at Il2CppDumper.Program.Main(String[] args)

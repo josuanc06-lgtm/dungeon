@@ -1,0 +1,60 @@
+package com.unity3d.player.a;
+
+import android.content.Context;
+import android.view.KeyEvent;
+import android.view.MotionEvent;
+import android.widget.FrameLayout;
+import com.unity3d.player.UnityPlayerForActivityOrService;
+
+/* JADX INFO: renamed from: com.unity3d.player.a.p, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public final class C0016p extends FrameLayout {
+    public final UnityPlayerForActivityOrService a;
+    public final com.unity3d.player.T b;
+
+    public C0016p(Context context, UnityPlayerForActivityOrService unityPlayerForActivityOrService) {
+        super(context);
+        this.a = unityPlayerForActivityOrService;
+        com.unity3d.player.T t = new com.unity3d.player.T(unityPlayerForActivityOrService);
+        this.b = t;
+        addView(t);
+    }
+
+    @Override // android.view.View, android.view.KeyEvent.Callback
+    public final boolean onKeyUp(int i, KeyEvent keyEvent) {
+        return this.a.injectEvent(keyEvent);
+    }
+
+    @Override // android.view.View, android.view.KeyEvent.Callback
+    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
+        return this.a.injectEvent(keyEvent);
+    }
+
+    @Override // android.view.View, android.view.KeyEvent.Callback
+    public final boolean onKeyMultiple(int i, int i2, KeyEvent keyEvent) {
+        return this.a.injectEvent(keyEvent);
+    }
+
+    @Override // android.view.View, android.view.KeyEvent.Callback
+    public final boolean onKeyLongPress(int i, KeyEvent keyEvent) {
+        return this.a.injectEvent(keyEvent);
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        C0007g c0007g = this.b.a;
+        if (c0007g == null || c0007g.a <= 0.0f) {
+            return this.a.injectEvent(motionEvent);
+        }
+        return false;
+    }
+
+    @Override // android.view.View
+    public final boolean onGenericMotionEvent(MotionEvent motionEvent) {
+        C0007g c0007g = this.b.a;
+        if (c0007g == null || c0007g.a <= 0.0f) {
+            return this.a.injectEvent(motionEvent);
+        }
+        return false;
+    }
+}
