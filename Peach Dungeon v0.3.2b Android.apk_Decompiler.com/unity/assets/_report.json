@@ -1,0 +1,153 @@
+{
+  "extractor": "UnityPy",
+  "unity_versions": [
+    "6000.3.6f1"
+  ],
+  "objects_found": {
+    "ComputeShader": 9,
+    "Font": 1,
+    "Material": 2,
+    "Mesh": 13,
+    "MonoBehaviour": 1,
+    "MonoScript": 30,
+    "Shader": 6,
+    "Texture2D": 37
+  },
+  "files_exported": {
+    "Font": 1,
+    "Mesh (raw fallback)": 13,
+    "MonoBehaviour": 2,
+    "Shader (raw fallback)": 6,
+    "Texture2D": 1
+  },
+  "failed_objects": 19,
+  "failures": [
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10200,
+      "error": "ValueError: Expected to read 26068 bytes, but only read 26040 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10202,
+      "error": "ValueError: Expected to read 1848 bytes, but only read 1820 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10203,
+      "error": "ValueError: Expected to read 6872 bytes, but only read 6844 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10204,
+      "error": "ValueError: Expected to read 7444 bytes, but only read 7416 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10205,
+      "error": "ValueError: Expected to read 24140 bytes, but only read 24112 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10206,
+      "error": "ValueError: Expected to read 5844 bytes, but only read 5816 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10207,
+      "error": "ValueError: Expected to read 33884 bytes, but only read 33856 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10208,
+      "error": "ValueError: Expected to read 36228 bytes, but only read 36200 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10209,
+      "error": "ValueError: Expected to read 7444 bytes, but only read 7416 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10210,
+      "error": "ValueError: Expected to read 636 bytes, but only read 608 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10211,
+      "error": "ValueError: Expected to read 1928 bytes, but only read 1900 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10212,
+      "error": "ValueError: Expected to read 848 bytes, but only read 820 bytes"
+    },
+    {
+      "type": "Mesh",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10213,
+      "error": "ValueError: Expected to read 592 bytes, but only read 564 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 17,
+      "error": "ValueError: Expected to read 16068 bytes, but only read 16060 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 68,
+      "error": "ValueError: Expected to read 26760 bytes, but only read 26752 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 69,
+      "error": "ValueError: Expected to read 7976 bytes, but only read 7968 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 70,
+      "error": "ValueError: Expected to read 7280 bytes, but only read 7272 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10101,
+      "error": "ValueError: Expected to read 8404 bytes, but only read 8396 bytes"
+    },
+    {
+      "type": "Shader",
+      "serialized_file": "0001_0001_unity default resources.assets",
+      "path_id": 10755,
+      "error": "ValueError: Expected to read 14216 bytes, but only read 14208 bytes"
+    }
+  ],
+  "input_failures": [
+    {
+      "input": "data.unity3d",
+      "error": "Invalid Unity embedded file range: resources.assets.resS"
+    }
+  ],
+  "truncated": "Unity image dimensions exceed the 64-megapixel safety limit",
+  "total_files_exported": 23,
+  "output_bytes": 299041,
+  "elapsed_seconds": 2.623,
+  "peak_memory_bytes": 3235688448,
+  "outcome": "partial",
+  "script_types_found": 30
+}
